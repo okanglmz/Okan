@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Floor shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M 6,42 Q 24,46 42,42 Q 24,38 6,42 Z" />
+    <!-- Back legs -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M 12,22 L 15,22 L 13,38 L 10,38 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M 33,22 L 36,22 L 38,38 L 35,38 Z" />
+    <!-- Back stretcher -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M 11,32 L 37,32 L 37,34 L 11,34 Z" />
+    <!-- Front apron / under-table frame -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M 7,20 L 41,20 L 41,24 L 7,24 Z" />
+    <!-- Front legs -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M 7,22 L 11,22 L 9,42 L 5,42 Z" />
+    <path
+        android:fillColor="#795548"
+        android:pathData="M 37,22 L 41,22 L 43,42 L 39,42 Z" />
+    <!-- Tabletop front edge thickness -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M 3,18 L 45,18 L 43,21 L 5,21 Z" />
+    <!-- Tabletop top surface -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M 7,12 L 41,12 L 45,18 L 3,18 Z" />
+    <!-- Tabletop subtle wood sheen -->
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M 10,14 L 38,14 L 37,15 L 11,15 Z" />
+</vector>

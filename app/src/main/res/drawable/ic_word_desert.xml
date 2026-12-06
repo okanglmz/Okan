@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Warm desert sky (gradient illusion using layered paths) -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M 0,0 L 48,0 L 48,48 L 0,48 Z" />
+
+    <!-- Hot Desert Sun -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M 36,12 A 6,6 0 1,1 36,12.01" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 36,12 A 4.5,4.5 0 1,1 36,12.01" />
+
+    <!-- Distant rocky ridges / mountains -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M 0,22 L 8,19 L 17,23 L 26,18 L 35,22 L 48,17 L 48,28 L 0,28 Z" />
+
+    <!-- Back sand dunes (soft golden yellow) -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M 0,24 Q 16,18 30,26 Q 40,30 48,23 L 48,48 L 0,48 Z" />
+    <!-- Back dune shaded side -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M 16,21 Q 24,24 30,26 L 48,27 L 48,32 L 20,32 Z" />
+
+    <!-- Middle sand dune -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M 0,31 Q 12,24 24,31 Q 36,36 48,29 L 48,48 L 0,48 Z" />
+    <!-- Middle dune shadow -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M 12,27.5 Q 18,30 24,31 L 48,34 L 48,38 L 16,38 Z" />
+
+    <!-- Front sand dunes (rich warm sand) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 0,37 Q 16,30 32,38 Q 42,42 48,36 L 48,48 L 0,48 Z" />
+    <!-- Front dune shadow -->
+    <path
+        android:fillColor="#FB8C00"
+        android:pathData="M 16,33.5 Q 24,36 32,38 L 48,41 L 48,48 L 22,48 Z" />
+
+    <!-- Wind ripples on sand -->
+    <path
+        android:strokeColor="#F57C00"
+        android:strokeWidth="0.8"
+        android:pathData="M 4,40 Q 8,39 12,41 M 6,43 Q 10,42 14,44 M 26,42 Q 31,40 36,43" />
+</vector>

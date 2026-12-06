@@ -1,0 +1,445 @@
+package com.example.data.repository
+
+import com.example.data.model.Grade8Test
+import com.example.data.model.Grade8TestQuestion
+
+/**
+ * YksPastExamsBatch1 contains the first 30 official YKS/YDT past exam questions (2018-2023)
+ * broken into 3 tests of exactly 10 questions each:
+ * - Test 1: Questions 1 - 10 (2018 & 2019 YDT Sözcük ve Edat Bilgisi)
+ * - Test 2: Questions 11 - 20 (2020 & 2021 YDT Sözcük ve Edat Bilgisi)
+ * - Test 3: Questions 21 - 30 (2022 & 2023 YDT Sözcük ve Edat Bilgisi)
+ */
+object YksPastExamsBatch1 {
+
+    private const val HEADER_PROMPT = "Cümlede boş bırakılan yerlere uygun düşen sözcük veya ifadeyi bulunuz."
+
+    val test1Questions: List<Grade8TestQuestion> = listOf(
+        Grade8TestQuestion(
+            id = "yks_p_t1_q1",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "1. United Nations Peacekeeping emerged out of World War II to help warring countries or communities to create the ---- for world peace. (2018-YDT)",
+            optionA = "inventions",
+            optionB = "predictions",
+            optionC = "interventions",
+            optionD = "accomplishments",
+            optionE = "conditions",
+            correctOption = "E",
+            explanation = "E) conditions -> 'create the conditions for world peace' ifadesi 'dünya barışı için gerekli şartları/koşulları oluşturmak' demektir. (inventions: icatlar, predictions: tahminler, interventions: müdahaleler, accomplishments: başarılar).",
+            illustrationEmoji = "🕊️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q2",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "2. Invented by the Chinese in the 9th century, gunpowder rapidly became a ---- factor in battle. (2018-YDT)",
+            optionA = "crucial",
+            optionB = "complicating",
+            optionC = "provable",
+            optionD = "virtual",
+            optionE = "limiting",
+            correctOption = "A",
+            explanation = "A) crucial -> 'crucial factor' (kritik, hayati faktör). 9. yüzyılda Çinliler tarafından icat edilen barut, savaşlarda hızla kritik/hayati bir faktör haline geldi. (complicating: zorlaştıran, provable: kanıtlanabilir, virtual: sanal, limiting: kısıtlayıcı).",
+            illustrationEmoji = "⚔️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q3",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "3. It is difficult to say ---- when people first started to make rope because very few early examples have survived until today. (2018-YDT)",
+            optionA = "eventually",
+            optionB = "importantly",
+            optionC = "exactly",
+            optionD = "consistently",
+            optionE = "partially",
+            correctOption = "C",
+            explanation = "C) exactly -> 'say exactly when' (tam olarak ne zaman başladığını söylemek). İnsanların ip yapmaya tam olarak ne zaman başladığını söylemek zordur çünkü çok az erken örnek günümüze ulaşmıştır. (eventually: sonunda, importantly: önemli ölçüde, consistently: tutarlı biçimde, partially: kısmen).",
+            illustrationEmoji = "🪢"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q4",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "4. The continents are the major land masses of the Earth and ---- around 29 per cent of the planet’s surface. (2018-YDT)",
+            optionA = "threaten",
+            optionB = "occupy",
+            optionC = "maintain",
+            optionD = "initiate",
+            optionE = "provide",
+            correctOption = "B",
+            explanation = "B) occupy -> 'occupy around 29 per cent' (yüzde 29'luk alan kaplamak/kaplar). Kıtalar Dünya'nın ana kara kütleleridir ve gezegen yüzeyinin yaklaşık %29'unu kaplar. (threaten: tehdit etmek, maintain: sürdürmek, initiate: başlatmak, provide: sağlamak).",
+            illustrationEmoji = "🌍"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q5",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "5. The Hanseatic League, a confederation of North German cities founded in the late 1200’s, ---- special areas in cities across north Europe and controlled most trading routes. (2018-YDT)",
+            optionA = "set up",
+            optionB = "put aside",
+            optionC = "turned down",
+            optionD = "came out",
+            optionE = "kept off",
+            correctOption = "A",
+            explanation = "A) set up -> 'set up special areas' (özel ticaret alanları/merkezleri kurdu). (put aside: bir kenara koymak/biriktirmek, turned down: reddetmek/kısmak, came out: ortaya çıkmak, kept off: uzak durmak).",
+            illustrationEmoji = "⛵"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q6",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "6. As soon as the computer was invented, a growing ---- for computers by scientists and engineers evolved, and numerous universities started their own projects to produce them in the 1940s. (2019-YDT)",
+            optionA = "isolation",
+            optionB = "concern",
+            optionC = "awareness",
+            optionD = "demand",
+            optionE = "variety",
+            correctOption = "D",
+            explanation = "D) demand -> 'growing demand for computers' (bilgisayarlara yönelik artan talep). Bilgisayar icat edilir edilmez bilim insanları ve mühendisler tarafından bilgisayarlara yönelik artan bir talep gelişti. (isolation: yalnızlık/izolasyon, concern: endişe, awareness: farkındalık, variety: çeşitlilik).",
+            illustrationEmoji = "💻"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q7",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "7. By messing with the balance of microorganisms in the body and by killing too many of the good bacteria in your gut, antibiotics may have certain ---- effects on your health. (2019-YDT)",
+            optionA = "prevalent",
+            optionB = "negligible",
+            optionC = "damaging",
+            optionD = "consistent",
+            optionE = "abundant",
+            correctOption = "C",
+            explanation = "C) damaging -> 'damaging effects on your health' (sağlığınız üzerinde zararlı/hasar verici etkiler). Bağırsaktaki yararlı bakterileri öldürerek antibiyotikler sağlık üzerinde zararlı etkilere yol açabilir. (prevalent: yaygın, negligible: ihmal edilebilir, consistent: tutarlı, abundant: bol/bereketli).",
+            illustrationEmoji = "💊"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q8",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "8. Current research has suggested that people who consume more trans fatty acids have ---- greater levels of aggression. (2019-YDT)",
+            optionA = "independently",
+            optionB = "significantly",
+            optionC = "deliberately",
+            optionD = "mutually",
+            optionE = "preciously",
+            correctOption = "B",
+            explanation = "B) significantly -> 'significantly greater levels' (belirgin/kayda değer derecede daha yüksek seviyeler). Trans yağ asitlerini daha çok tüketen kişilerin belirgin biçimde daha yüksek saldırganlık düzeylerine sahip olduğunu göstermektedir. (independently: bağımsızca, deliberately: kasten/kasıtlı olarak, mutually: karşılıklı olarak, preciously: kıymetli bir şekilde).",
+            illustrationEmoji = "🔬"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q9",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "9. In crime scene investigation, forensic science ---- evidence that may link a suspect to a crime or prove him or her innocent. (2019-YDT)",
+            optionA = "initiates",
+            optionB = "accelerates",
+            optionC = "precedes",
+            optionD = "counters",
+            optionE = "provides",
+            correctOption = "E",
+            explanation = "E) provides -> 'provides evidence' (kanıt/delil sağlar). Olay yeri incelemesinde adli tıp, bir şüpheliyi suça bağlayabilecek veya suçsuzluğunu ispatlayabilecek deliller sağlar. (initiates: başlatır, accelerates: hızlandırır, precedes: öncesinde gelir, counters: karşı koyar).",
+            illustrationEmoji = "🔍"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t1_q10",
+            unitTitle = "YKS Çıkmış Sorular • Test 1 (2018-2019 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "10. Although the game of baseball as it is known today is uniquely American, it ---- the popular English children’s bat-and-ball game called rounders. (2019-YDT)",
+            optionA = "gets along",
+            optionB = "derives from",
+            optionC = "accounts for",
+            optionD = "goes through",
+            optionE = "brings about",
+            correctOption = "B",
+            explanation = "B) derives from -> 'derives from' (-den türemek, kökenini almak). Beyzbol günümüzde Amerikan olarak bilinse de, rounders adlı popüler İngiliz çocuk oyunundan türemiştir. (gets along: iyi geçinmek, accounts for: oluşturmak/açıklamak, goes through: yaşamak/geçirmek, brings about: sebep olmak).",
+            illustrationEmoji = "⚾"
+        )
+    )
+
+    val test2Questions: List<Grade8TestQuestion> = listOf(
+        Grade8TestQuestion(
+            id = "yks_p_t2_q1",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "1. Although considering how someone may react to a situation can be worthwhile, making ---- about another person’s behaviour may lead you to the wrong conclusions. (2020-YDT)",
+            optionA = "promises",
+            optionB = "assumptions",
+            optionC = "mistakes",
+            optionD = "priorities",
+            optionE = "compliments",
+            correctOption = "B",
+            explanation = "B) assumptions -> 'make assumptions about' (hakkında varsayımlarda bulunmak). Başka birinin davranışı hakkında varsayımlarda bulunmak sizi yanlış sonuçlara götürebilir. (promises: sözler, mistakes: hatalar, priorities: öncelikler, compliments: övgüler/iltifatlar).",
+            illustrationEmoji = "🤔"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q2",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "2. By the time psychology came into its own as an ---- discipline after separating from philosophy, the scientific revolution was two centuries old. (2020-YDT)",
+            optionA = "offensive",
+            optionB = "artificial",
+            optionC = "inadequate",
+            optionD = "independent",
+            optionE = "outdated",
+            correctOption = "D",
+            explanation = "D) independent -> 'independent discipline' (bağımsız bir disiplin/bilim dalı). Psikoloji felsefeden ayrılarak bağımsız bir disiplin haline geldiğinde, bilimsel devrim iki asırlıktı. (offensive: saldırgan/kırıcı, artificial: yapay, inadequate: yetersiz, outdated: modası geçmiş).",
+            illustrationEmoji = "🧠"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q3",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "3. ----, the Universe was too energetic for stars to form, but as it expanded and cooled, it became possible for gravity to form clumps of gas. (2020-YDT)",
+            optionA = "Initially",
+            optionB = "Frankly",
+            optionC = "Virtually",
+            optionD = "Ultimately",
+            optionE = "Merely",
+            correctOption = "A",
+            explanation = "A) Initially -> 'Initially' (Başlangıçta / İlk olarak). Başlangıçta evren yıldızların oluşması için fazla enerjikti, ancak genişleyip soğudukça kütleçekiminin gaz kümeleri oluşturması mümkün oldu. (Frankly: açıkçası, Virtually: neredeyse/sanal olarak, Ultimately: nihayetinde/sonuçta, Merely: yalnızca/sadece).",
+            illustrationEmoji = "✨"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q4",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "4. Mobile learning, the role of which in education is becoming quite important, is often applied outside classrooms to ---- the learning that takes place inside classrooms. (2020-YDT)",
+            optionA = "enhance",
+            optionB = "insist",
+            optionC = "require",
+            optionD = "suspect",
+            optionE = "provide",
+            correctOption = "A",
+            explanation = "A) enhance -> 'enhance the learning' (öğrenmeyi pekiştirmek, geliştirmek, artırmak). Mobil öğrenme, sınıf içinde gerçekleşen öğrenmeyi geliştirmek/güçlendirmek için sınıf dışında sıklıkla uygulanır. (insist: ısrar etmek, require: gerektirmek, suspect: şüphelenmek, provide: sağlamak).",
+            illustrationEmoji = "📱"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q5",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "5. In wealthier parts of the world, heart disease and strokes ---- over a quarter of deaths and there are many factors at play, with conventional wisdom identifying cholesterol as one of the biggest offenders. (2020-YDT)",
+            optionA = "rest on",
+            optionB = "go through",
+            optionC = "account for",
+            optionD = "bring down",
+            optionE = "stem from",
+            correctOption = "C",
+            explanation = "C) account for -> 'account for over a quarter of deaths' (ölümlerin dörtte birinden fazlasını oluşturmaktadır / sorumludur). (rest on: dayanmak, go through: yaşamak/geçirmek, bring down: devirmek/azaltmak, stem from: -den kaynaklanmak).",
+            illustrationEmoji = "❤️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q6",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "6. The achievements of Sherlock Holmes, the most famous fictional detective in history, derive from his ---- to balance the physical evidence of a case with the more challenging subjective truths into a single coherent judgement. (2021-YDT)",
+            optionA = "capability",
+            optionB = "prejudice",
+            optionC = "deception",
+            optionD = "resistance",
+            optionE = "nomination",
+            correctOption = "A",
+            explanation = "A) capability -> 'his capability to balance' (dengeleme yeteneği / kabiliyeti). Sherlock Holmes'un başarıları, bir vakanın somut delilleri ile öznel gerçeklerini dengeli ve tutarlı bir yargıya dönüştürme yeteneğinden (capability) kaynaklanır. (prejudice: önyargı, deception: hile/aldatma, resistance: direnç, nomination: aday gösterme).",
+            illustrationEmoji = "🕵️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q7",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "7. In 1558, Queen Mary I of England was persuaded by her husband, King Philip II of Spain, to join him in a renewed war with France, which proved ---- for England as it led to the loss of Calais, England’s last foothold in continental Europe. (2021-YDT)",
+            optionA = "compatible",
+            optionB = "vulnerable",
+            optionC = "predictable",
+            optionD = "disastrous",
+            optionE = "indicative",
+            correctOption = "D",
+            explanation = "D) disastrous -> 'proved disastrous for England' (İngiltere için felaketle sonuçlandı / yıkıcı oldu). Calais'nin kaybına yol açtığı için bu savaş İngiltere adına felaket (disastrous) oldu. (compatible: uyumlu, vulnerable: savunmasız, predictable: öngörülebilir, indicative: gösterge).",
+            illustrationEmoji = "👑"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q8",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "8. Governments around the world, in partnership with civil society, must continue to act ---- against the tobacco epidemic – the leading global cause of preventable death. (2021-YDT)",
+            optionA = "deficiently",
+            optionB = "decisively",
+            optionC = "suspiciously",
+            optionD = "adversely",
+            optionE = "roughly",
+            correctOption = "B",
+            explanation = "B) decisively -> 'act decisively against' (kararlı bir şekilde harekete geçmek). Hükümetler tütün salgınına karşı kararlı bir biçimde (decisively) harekete geçmeye devam etmelidir. (deficiently: yetersizce/eksik olarak, suspiciously: şüpheyle, adversely: olumsuz olarak, roughly: kabaca).",
+            illustrationEmoji = "🏛️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q9",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "9. The term ‘Geography’ formally applies to an academic discipline that ---- the study of the Earth’s surface, its inhabitants, and more recently, its environment. (2021-YDT)",
+            optionA = "attaches",
+            optionB = "occupies",
+            optionC = "considers",
+            optionD = "inhabits",
+            optionE = "encompasses",
+            correctOption = "E",
+            explanation = "E) encompasses -> 'encompasses the study of' (çalışmasını kapsar / içeren). Coğrafya terimi yeryüzü, sakinleri ve çevresi üzerine yapılan çalışmaları kapsayan (encompasses) bir disiplindir. (attaches: ekler/bağlar, occupies: işgal eder/kaplar, considers: dikkate alır, inhabits: ikamet eder).",
+            illustrationEmoji = "🗺️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t2_q10",
+            unitTitle = "YKS Çıkmış Sorular • Test 2 (2020-2021 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "10. Serotonin is responsible for maintaining appetite, sleep, and mood balance, but a deficit of it ---- depression. (2021-YDT)",
+            optionA = "brings about",
+            optionB = "takes over",
+            optionC = "keeps on",
+            optionD = "turns down",
+            optionE = "gives off",
+            correctOption = "A",
+            explanation = "A) brings about -> 'brings about depression' (depresyona yol açar / neden olur). Serotonin eksikliği depresyona yol açar (brings about). (takes over: devralmak, keeps on: devam etmek, turns down: reddetmek/kısmak, gives off: yaymak/salmak).",
+            illustrationEmoji = "🧬"
+        )
+    )
+
+    val test3Questions: List<Grade8TestQuestion> = listOf(
+        Grade8TestQuestion(
+            id = "yks_p_t3_q1",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "1. Fairly accurate meteorological ---- are often made by looking at the shape of clouds and watching how they change. (2022-YDT)",
+            optionA = "causes",
+            optionB = "predictions",
+            optionC = "speculations",
+            optionD = "inclusions",
+            optionE = "expansions",
+            correctOption = "B",
+            explanation = "B) predictions -> 'meteorological predictions' (meteorolojik tahminler). Bulutların şekline bakılarak ve değişimleri izlenerek oldukça doğru meteorolojik tahminler yapılabilir. (causes: nedenler, speculations: spekülasyonlar, inclusions: dahil etmeler, expansions: genişlemeler).",
+            illustrationEmoji = "☁️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q2",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "2. The food industry, encompassing businesses that produce, package, prepare, and serve foods and beverages, brings us a food supply which is ---- and readily available. (2022-YDT)",
+            optionA = "decisive",
+            optionB = "abundant",
+            optionC = "obsolete",
+            optionD = "futile",
+            optionE = "implicit",
+            correctOption = "B",
+            explanation = "B) abundant -> 'food supply which is abundant and readily available' (bol ve kolayca erişilebilir gıda arzı). Gıda sektörü bize bol (abundant) ve kolayca ulaşılabilir bir gıda kaynağı sağlar. (decisive: belirleyici/kesin, obsolete: modası geçmiş/kullanım dışı, futile: nafile/boşuna, implicit: üstü kapalı/ima edilen).",
+            illustrationEmoji = "🥗"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q3",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "3. Although children’s literature is intended ---- for children, it is more accurate to view such texts as having dual audiences of children and adults. (2022-YDT)",
+            optionA = "tightly",
+            optionB = "primarily",
+            optionC = "vividly",
+            optionD = "allegedly",
+            optionE = "divisively",
+            correctOption = "B",
+            explanation = "B) primarily -> 'intended primarily for children' (öncelikli olarak / esasen çocuklar için tasarlanmış olsa da). Çocuk edebiyatı öncelikli olarak (primarily) çocuklar için hedeflense de, hem çocuk hem yetişkin kitleye sahip olarak değerlendirilmesi daha doğrudur. (tightly: sıkıca, vividly: canlı şekilde, allegedly: iddia edildiğine göre, divisively: bölücü biçimde).",
+            illustrationEmoji = "📚"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q4",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "4. As their pregnancy ----, most women become increasingly short of breath because of the effect of the hormone progesterone on the central breathing system. (2022-YDT)",
+            optionA = "expands",
+            optionB = "progresses",
+            optionC = "persuades",
+            optionD = "differs",
+            optionE = "boosts",
+            correctOption = "B",
+            explanation = "B) progresses -> 'As their pregnancy progresses' (Hamilelikleri ilerledikçe). Hamilelik ilerledikçe (progresses), progesteron hormonunun etkisiyle nefes darlığı artar. (expands: genişler, persuades: ikna eder, differs: farklılaşır, boosts: artırır/yükseltir).",
+            illustrationEmoji = "🩺"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q5",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "5. World War II was a catastrophic event that was by far the most deadly and destructive war in human history as it raged on for almost six years in Europe and ---- the death of millions of civilians. (2022-YDT)",
+            optionA = "resulted in",
+            optionB = "stemmed from",
+            optionC = "took over",
+            optionD = "turned into",
+            optionE = "amounted to",
+            correctOption = "A",
+            explanation = "A) resulted in -> 'resulted in the death of millions of civilians' (milyonlarca sivilin ölümüyle sonuçlandı / ölümüne yol açtı). (stemmed from: -den kaynaklandı, took over: devraldı, turned into: dönüştü, amounted to: toplamına ulaştı).",
+            illustrationEmoji = "🕊️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q6",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "6. Scientists believe an asteroid struck the planet Earth off Mexico’s Yucatán Peninsula some 65 million years ago, bringing about the ---- of almost 50 percent of the plant species then living on Earth. (2023-YDT)",
+            optionA = "extinction",
+            optionB = "identification",
+            optionC = "differentiation",
+            optionD = "invasion",
+            optionE = "exhibition",
+            correctOption = "A",
+            explanation = "A) extinction -> 'bringing about the extinction of' (neslinin tükenmesine yol açarak). 65 milyon yıl önce bir asteroidin çarpması bitki türlerinin neredeyse %50'sinin yok olmasına / neslinin tükenmesine (extinction) yol açtı. (identification: teşhis/kimlik belirleme, differentiation: farklılaşma, invasion: istila, exhibition: sergi).",
+            illustrationEmoji = "☄️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q7",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "7. The influence of ancient Greek civilisation, art and architecture, which were passed on by the Romans, is still ---- all around us. (2023-YDT)",
+            optionA = "abrupt",
+            optionB = "reasonable",
+            optionC = "competitive",
+            optionD = "visible",
+            optionE = "confidential",
+            correctOption = "D",
+            explanation = "D) visible -> 'is still visible all around us' (çevremizde hâlâ görünürdür / görülebilmektedir). Antik Yunan medeniyeti, sanatı ve mimarisinin etkisi günümüzde çevremizde hâlâ görünür (visible) durumdadır. (abrupt: ani/sert, reasonable: makul, competitive: rekabetçi, confidential: gizli).",
+            illustrationEmoji = "🏛️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q8",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "8. While toys today are ---- associated with children, historically, toys were the province of adults and were only gradually passed on to the young. (2023-YDT)",
+            optionA = "separately",
+            optionB = "consecutively",
+            optionC = "widely",
+            optionD = "slightly",
+            optionE = "arbitrarily",
+            correctOption = "C",
+            explanation = "C) widely -> 'widely associated with children' (yaygın biçimde çocuklarla bağdaştırılsa da). Günümüzde oyuncaklar yaygın olarak (widely) çocuklarla bağdaştırılsa da, tarihsel olarak yetişkinlere aitti. (separately: ayrı ayrı, consecutively: art arda, slightly: hafifçe, arbitrarily: keyfi biçimde).",
+            illustrationEmoji = "🧸"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q9",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "9. Cognitive and behavioural changes after a stroke are common yet often ---- because their effects may be subtle. (2023-YDT)",
+            optionA = "overlooked",
+            optionB = "identified",
+            optionC = "avoided",
+            optionD = "estimated",
+            optionE = "examined",
+            correctOption = "A",
+            explanation = "A) overlooked -> 'common yet often overlooked' (yaygın fakat etkileri belirsiz olabileceğinden genellikle gözden kaçan / ihmal edilen). İnme sonrası bilişsel ve davranışsal değişimler yaygındır ancak sıklıkla gözden kaçırılır (overlooked). (identified: belirlenmiş, avoided: kaçınılmış, estimated: tahmin edilmiş, examined: incelenmiş).",
+            illustrationEmoji = "🧠"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t3_q10",
+            unitTitle = "YKS Çıkmış Sorular • Test 3 (2022-2023 YDT)",
+            promptText = HEADER_PROMPT,
+            questionText = "10. It is important to have big goals, but we need to ---- these goals into small, measurable pieces, or milestones, making them easier to handle and achieve. (2023-YDT)",
+            optionA = "break down",
+            optionB = "reflect on",
+            optionC = "pull through",
+            optionD = "cut off",
+            optionE = "put off",
+            correctOption = "A",
+            explanation = "A) break down -> 'break down these goals into small pieces' (bu hedefleri küçük parçalara bölmek / ayırmak). Büyük hedeflere sahip olmak önemlidir ancak bu hedefleri küçük ve ölçülebilir adımlara ayırmamız (break down) gerekir. (reflect on: üzerine düşünmek, pull through: atlatmak/iyileşmek, cut off: kesmek/bağlantıyı koparmak, put off: ertelemek).",
+            illustrationEmoji = "🎯"
+        )
+    )
+}

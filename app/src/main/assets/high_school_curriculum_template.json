@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "High School English Curriculum Schema (Grades 9-12)",
+  "description": "Standardized schema and expandable placeholder template for Maarif Modeli (9, 10, 11) & Klasik Müfredat (12)",
+  "word_entry_template_instruction": "Add new vocabulary items to any theme's words array using this single-line JSON format: {\"english\": \"example\", \"turkish\": \"örnek\", \"partOfSpeech\": \"n\", \"exampleSentence\": \"This is an example sentence.\", \"emoji\": \"✨\"}",
+  "grades": [
+    {
+      "grade": 9,
+      "title": "9. Sınıf",
+      "curriculumModel": "Maarif Modeli",
+      "cefrLevel": "B1.1",
+      "themes": [
+        { "themeNumber": 1, "title": "School Life", "turkishTitle": "Okul Yaşamı", "emoji": "🏫", "words": [] },
+        { "themeNumber": 2, "title": "Classroom Life", "turkishTitle": "Sınıf Yaşamı", "emoji": "🎒", "words": [] },
+        { "themeNumber": 3, "title": "Personal Life: Physical Appearance & Personality", "turkishTitle": "Kişisel Yaşam: Fiziksel Görünüş ve Kişilik", "emoji": "👤", "words": [] },
+        { "themeNumber": 4, "title": "Family Life", "turkishTitle": "Aile Yaşamı", "emoji": "👨‍👩‍👧‍👦", "words": [] },
+        { "themeNumber": 5, "title": "Life in the House & Neighbourhood", "turkishTitle": "Ev ve Mahalle Yaşamı", "emoji": "🏡", "words": [] },
+        { "themeNumber": 6, "title": "Life in the City & Country", "turkishTitle": "Şehir ve Ülke Yaşamı", "emoji": "🏙️", "words": [] },
+        { "themeNumber": 7, "title": "Life in the World & Nature", "turkishTitle": "Dünya ve Doğa Yaşamı", "emoji": "🌍", "words": [] },
+        { "themeNumber": 8, "title": "Life in the Universe & Future", "turkishTitle": "Evren ve Gelecekte Yaşam", "emoji": "🚀", "words": [] }
+      ]
+    },
+    {
+      "grade": 10,
+      "title": "10. Sınıf",
+      "curriculumModel": "Maarif Modeli",
+      "cefrLevel": "B1.2",
+      "themes": [
+        { "themeNumber": 1, "title": "School Life & Education", "turkishTitle": "Okul Yaşamı ve Eğitim", "emoji": "🎓", "words": [] },
+        { "themeNumber": 2, "title": "Classroom Life & Learning", "turkishTitle": "Sınıf Yaşamı ve Öğrenme", "emoji": "📚", "words": [] },
+        { "themeNumber": 3, "title": "Personal Life & Well-Being", "turkishTitle": "Kişisel Yaşam ve İyi Oluş", "emoji": "🧘", "words": [] },
+        { "themeNumber": 4, "title": "Family Life & Home", "turkishTitle": "Aile Yaşamı ve Ev", "emoji": "🏠", "words": [] },
+        { "themeNumber": 5, "title": "Life in the Neighbourhood & City & Social Life", "turkishTitle": "Mahalle, Şehir ve Sosyal Yaşam", "emoji": "🏙️", "words": [] },
+        { "themeNumber": 6, "title": "Life in the World and Culture", "turkishTitle": "Dünyada Yaşam ve Kültür", "emoji": "🌐", "words": [] },
+        { "themeNumber": 7, "title": "Life in Nature & Global Problems", "turkishTitle": "Doğada Yaşam ve Küresel Sorunlar", "emoji": "🌿", "words": [] },
+        { "themeNumber": 8, "title": "Life in the Universe & Future", "turkishTitle": "Evren ve Gelecekte Yaşam", "emoji": "🪐", "words": [] }
+      ]
+    },
+    {
+      "grade": 11,
+      "title": "11. Sınıf",
+      "curriculumModel": "Maarif Modeli",
+      "cefrLevel": "B1.3",
+      "hasActiveTests": true,
+      "themes": [
+        { "themeNumber": 1, "title": "School Life & Education", "turkishTitle": "Okul Yaşamı ve Eğitim", "emoji": "🏫", "words": [] },
+        { "themeNumber": 2, "title": "Classroom Life & Learning", "turkishTitle": "Sınıf Yaşamı ve Öğrenme", "emoji": "📝", "words": [] },
+        { "themeNumber": 3, "title": "Personal Life & Well-Being", "turkishTitle": "Kişisel Yaşam ve İyi Oluş", "emoji": "💪", "words": [] },
+        { "themeNumber": 4, "title": "Family Life & Home", "turkishTitle": "Aile Yaşamı ve Ev", "emoji": "🏡", "words": [] },
+        { "themeNumber": 5, "title": "Life in the Neighbourhood & City & Social Life", "turkishTitle": "Mahalle, Şehir ve Sosyal Yaşam", "emoji": "🏙️", "words": [] },
+        { "themeNumber": 6, "title": "Life in the World and Culture", "turkishTitle": "Dünyada Yaşam ve Kültür", "emoji": "🎭", "words": [] },
+        { "themeNumber": 7, "title": "Life in Nature & Global Problems", "turkishTitle": "Doğada Yaşam ve Küresel Sorunlar", "emoji": "🌍", "words": [] },
+        { "themeNumber": 8, "title": "Life in the Universe & Future", "turkishTitle": "Evren ve Gelecekte Yaşam", "emoji": "🔬", "words": [] }
+      ]
+    },
+    {
+      "grade": 12,
+      "title": "12. Sınıf",
+      "curriculumModel": "Klasik Müfredat",
+      "cefrLevel": "B2.1",
+      "hasActiveTests": true,
+      "themes": [
+        { "themeNumber": 1, "title": "Music", "turkishTitle": "Müzik", "emoji": "🎵", "words": [] },
+        { "themeNumber": 2, "title": "Friendship", "turkishTitle": "Arkadaşlık", "emoji": "🤝", "words": [] },
+        { "themeNumber": 3, "title": "Human Rights", "turkishTitle": "İnsan Hakları", "emoji": "⚖️", "words": [] },
+        { "themeNumber": 4, "title": "Coming Soon", "turkishTitle": "Yakında / Gelecek Planları", "emoji": "⏳", "words": [] },
+        { "themeNumber": 5, "title": "Psychology", "turkishTitle": "Psikoloji", "emoji": "🧠", "words": [] },
+        { "themeNumber": 6, "title": "Favors", "turkishTitle": "İyilikler / Yardımlaşma", "emoji": "🤲", "words": [] },
+        { "themeNumber": 7, "title": "News Stories", "turkishTitle": "Haber Hikayeleri", "emoji": "📰", "words": [] },
+        { "themeNumber": 8, "title": "Alternative Energy", "turkishTitle": "Alternatif Enerji", "emoji": "⚡", "words": [] },
+        { "themeNumber": 9, "title": "Technology", "turkishTitle": "Teknoloji", "emoji": "💻", "words": [] },
+        { "themeNumber": 10, "title": "Manners", "turkishTitle": "Görgü Kuralları", "emoji": "🎩", "words": [] }
+      ]
+    }
+  ]
+}

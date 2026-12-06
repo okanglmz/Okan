@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Floor shadow -->
+    <path
+        android:fillColor="#20000000"
+        android:pathData="M 6,43 Q 24,46 42,43 Q 24,40 6,43 Z" />
+
+    <!-- Chair backrest -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M 8,15 L 18,15 Q 19,15 19,16 L 19,25 Q 19,26 18,26 L 8,26 Q 7,26 7,25 L 7,16 Q 7,15 8,15 Z" />
+    <!-- Chair seat -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M 6,26 L 20,26 L 22,30 L 6,30 Z" />
+    <!-- Chair metal legs -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 8,30 L 10,30 L 9,43 L 7,43 Z M 18,30 L 20,30 L 20,43 L 18,43 Z" />
+
+    <!-- Connecting frame to desk -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M 17,37 L 27,37 L 27,39 L 17,39 Z" />
+
+    <!-- Desk metal legs -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 26,26 L 28,26 L 28,43 L 26,43 Z M 38,26 L 40,26 L 41,43 L 39,43 Z" />
+
+    <!-- Desk book box / under-shelf -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M 24,24 L 42,24 L 42,27 L 24,27 Z" />
+
+    <!-- Desk top wooden board -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M 22,17 L 44,17 L 42,24 L 20,24 Z" />
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M 20,23 L 42,23 L 42,25 L 20,25 Z" />
+
+    <!-- Open notebook on desk -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 28,18 L 36,18 L 35,22 L 27,22 Z" />
+    <path
+        android:strokeColor="#78909C"
+        android:strokeWidth="0.6"
+        android:pathData="M 31.5,18 L 31,22" />
+    <!-- Pencil on desk -->
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="1"
+        android:pathData="M 38,19 L 40,21" />
+</vector>

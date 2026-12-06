@@ -1,0 +1,445 @@
+package com.example.data.repository
+
+import com.example.data.model.Grade8TestQuestion
+
+/**
+ * YksPastExamsBatch2 contains Batch 2 of official YKS/YDT past exam questions (Questions 31 to 60)
+ * formatted into 3 tests of exactly 10 questions each:
+ * - Test 4: Questions 31 - 40 (2024 & 2025 YDT Sözcük ve Phrasal Verb Bilgisi)
+ * - Test 5: Questions 41 - 50 (2026 YDT Sözcük Bilgisi + 2018 YDT Dilbilgisi / Zamanlar & Edatlar)
+ * - Test 6: Questions 51 - 60 (2018 & 2019 YDT Dilbilgisi / Bağlaçlar, Kısaltmalar & Edatlar)
+ */
+object YksPastExamsBatch2 {
+
+    private const val VOCAB_PROMPT = "Cümlede boş bırakılan yerlere uygun düşen sözcük veya ifadeyi bulunuz."
+    private const val GRAMMAR_PROMPT = "Cümlede boş bırakılan yerlere uygun düşen sözcük veya ifadeyi bulunuz. [Dilbilgisi / Grammar]"
+
+    val test4Questions: List<Grade8TestQuestion> = listOf(
+        Grade8TestQuestion(
+            id = "yks_p_t4_q1",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "1. While most synthetic vitamins are just as useful as the natural forms, controversy has arisen over the ---- of synthetic versus natural forms of vitamin E. (2024-YDT)",
+            optionA = "adjustment",
+            optionB = "vulnerability",
+            optionC = "efficacy",
+            optionD = "severity",
+            optionE = "inspection",
+            correctOption = "C",
+            explanation = "C) efficacy -> 'efficacy' (etkililik, tesir gücü). Sentetik vitamin E'nin doğal forma kıyasla etkililiği (efficacy) üzerine tartışmalar ortaya çıkmıştır. (adjustment: ayarlama, vulnerability: kırılganlık, severity: ciddiyet/şiddet, inspection: teftiş).",
+            illustrationEmoji = "💊"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q2",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "2. The problem of evaluating new biomedical technologies and their relationship both to individuals and to society is ---- as technology comes evermore to dominate the biological lives of humans. (2024-YDT)",
+            optionA = "inferior",
+            optionB = "accessible",
+            optionC = "sustainable",
+            optionD = "crucial",
+            optionE = "appropriate",
+            correctOption = "D",
+            explanation = "D) crucial -> 'crucial' (kritik, hayati, son derece önemli). Biyomedikal teknolojilerin birey ve toplumla ilişkisini değerlendirme sorunu hayati (crucial) bir konudur. (inferior: aşağı/düşük, accessible: erişilebilir, sustainable: sürdürülebilir, appropriate: uygun).",
+            illustrationEmoji = "🧬"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q3",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "3. Animation is the rapid display of a sequence of images, each ---- different from the last, to give the illusion of motion. (2024-YDT)",
+            optionA = "notoriously",
+            optionB = "slightly",
+            optionC = "coincidentally",
+            optionD = "arguably",
+            optionE = "adversely",
+            correctOption = "B",
+            explanation = "B) slightly -> 'slightly different' (birbirinden birazcık/hafifçe farklı). Animasyon, hareket yanılsaması oluşturmak için her biri bir öncekinden hafifçe/birazcık (slightly) farklı görüntülerin hızlı gösterimidir. (notoriously: adı kötüye çıkmış şekilde, coincidentally: tesadüfen, arguably: muhtemelen, adversely: olumsuz olarak).",
+            illustrationEmoji = "🎞️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q4",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "4. With the knowledge that surface and ground waters are resources that can be overused, farmers are paying attention to the methods of conserving and reusing water while ---- the growth of their crops. (2024-YDT)",
+            optionA = "transmitting",
+            optionB = "surrendering",
+            optionC = "admitting",
+            optionD = "installing",
+            optionE = "maintaining",
+            correctOption = "E",
+            explanation = "E) maintaining -> 'maintaining the growth' (ürünlerin büyümesini/gelişimini sürdürürken). Çiftçiler bir yandan ekinlerin gelişimini sürdürürken (maintaining) diğer yandan suyu koruma yöntemlerine dikkat etmektedir. (transmitting: iletmek, surrendering: teslim olmak, admitting: itiraf etmek, installing: kurmak).",
+            illustrationEmoji = "🌾"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q5",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "5. There is no single person ---- inventing the bicycle since many people independently developed models throughout history that would lead to the creation of bicycle as it is known today. (2024-YDT)",
+            optionA = "exposed to",
+            optionB = "derived from",
+            optionC = "credited with",
+            optionD = "deprived of",
+            optionE = "counted against",
+            correctOption = "C",
+            explanation = "C) credited with -> 'credited with doing something' (bir şeyi yapmakla anılmak, başarısı mal edilmek). Bisikleti icat etme başarısının atfedildiği (credited with) tek bir kişi yoktur. (exposed to: maruz kalmış, derived from: -den türemiş, deprived of: -den yoksun, counted against: aleyhine sayılmak).",
+            illustrationEmoji = "🚲"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q6",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "6. Britain is well endowed with minerals, particularly lead, iron, and coal, and the widespread ---- of these minerals is one of the reasons why Britain was the home of the Industrial Revolution. (2025-YDT)",
+            optionA = "accuracy",
+            optionB = "urgency",
+            optionC = "delicacy",
+            optionD = "availability",
+            optionE = "severity",
+            correctOption = "D",
+            explanation = "D) availability -> 'widespread availability' (yaygın bulunabilirlik/mevcudiyet). Bu madenlerin yaygın bulunabilirliği (availability), İngiltere'nin Sanayi Devrimi'ne ev sahipliği yapmasının nedenlerindendir. (accuracy: doğruluk, urgency: aciliyet, delicacy: nezaket/hassasiyet, severity: şiddet/ciddiyet).",
+            illustrationEmoji = "⛏️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q7",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "7. From digital supply networks to data-driven personalised medicine, technological advances are giving rise to ---- opportunities for innovation and growth. (2025-YDT)",
+            optionA = "unfeasible",
+            optionB = "irreversible",
+            optionC = "unprecedented",
+            optionD = "inconsistent",
+            optionE = "unsustainable",
+            correctOption = "C",
+            explanation = "C) unprecedented -> 'unprecedented opportunities' (eşi benzeri görülmemiş fırsatlar). Teknolojik ilerlemeler büyüme için eşi görülmemiş (unprecedented) fırsatların doğmasını sağlamaktadır. (unfeasible: imkânsız, irreversible: geri döndürülemez, inconsistent: tutarsız, unsustainable: sürdürülemez).",
+            illustrationEmoji = "💡"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q8",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "8. Creativity is a complex process that has not been ---- understood yet, but it can be simply defined as the ability to produce original ideas in order to improve a work or situation. (2025-YDT)",
+            optionA = "thoroughly",
+            optionB = "deniably",
+            optionC = "compulsorily",
+            optionD = "adversely",
+            optionE = "scarcely",
+            correctOption = "A",
+            explanation = "A) thoroughly -> 'thoroughly understood' (tam anlamıyla, etraflıca anlaşılmış). Yaratıcılık henüz tam olarak/derinlemesine (thoroughly) anlaşılamamış karmaşık bir süreçtir. (deniably: inkâr edilebilir şekilde, compulsorily: zorunlu olarak, adversely: olumsuz biçimde, scarcely: neredeyse hiç).",
+            illustrationEmoji = "🎨"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q9",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "9. Proper nutrition and good medical care, especially during the first year of life, significantly ---- an infant’s cognitive and physical development. (2025-YDT)",
+            optionA = "constrain",
+            optionB = "exploit",
+            optionC = "enhance",
+            optionD = "overcome",
+            optionE = "scatter",
+            correctOption = "C",
+            explanation = "C) enhance -> 'enhance' (geliştirmek, artırmak). Uygun beslenme ve iyi tıbbi bakım bir bebeğin bilişsel ve fiziksel gelişimini belirgin derecede geliştirir/artırır (enhance). (constrain: kısıtlamak, exploit: sömürmek, overcome: üstesinden gelmek, scatter: dağıtmak).",
+            illustrationEmoji = "👶"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t4_q10",
+            unitTitle = "YKS Çıkmış Sorular • Test 4 (2024-2025 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "10. Whale sharks, the world’s largest fish, are regarded as a vulnerable species as their population has been falling dramatically, which ---- strict environmental regulation for their protection. (2025-YDT)",
+            optionA = "turns down",
+            optionB = "calls for",
+            optionC = "wards off",
+            optionD = "deviates from",
+            optionE = "prevails over",
+            correctOption = "B",
+            explanation = "B) calls for -> 'calls for' (gerektirmek, talep etmek, çağrıda bulunmak). Balina köpekbalıklarının nüfusunun hızla düşmesi, korunmaları için sıkı çevre düzenlemeleri gerektirmektedir (calls for). (turns down: reddetmek, wards off: savuşturmak, deviates from: sapmak, prevails over: üstün gelmek).",
+            illustrationEmoji = "🐋"
+        )
+    )
+
+    val test5Questions: List<Grade8TestQuestion> = listOf(
+        Grade8TestQuestion(
+            id = "yks_p_t5_q1",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "1. While offshore wind farms can save a lot of money over time, ---- of these huge structures remains a big financial challenge for regional utilities. (2026-YDT)",
+            optionA = "competition",
+            optionB = "approximation",
+            optionC = "installation",
+            optionD = "assumption",
+            optionE = "deception",
+            correctOption = "C",
+            explanation = "C) installation -> 'installation' (kurulum, montaj). Deniz üstü rüzgâr santralleri zamanla çok tasarruf sağlasa da, bu dev yapıların kurulumu (installation) büyük bir mali zorluktur. (competition: rekabet, approximation: yaklaşım, assumption: varsayım, deception: aldatma).",
+            illustrationEmoji = "💨"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q2",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "2. Translated into almost all languages, Aesop’s fables are often encountered frequently in popular culture and over time they have become an ---- part of children’s literature. (2026-YDT)",
+            optionA = "indifferent",
+            optionB = "indispensable",
+            optionC = "imprecise",
+            optionD = "impartial",
+            optionE = "unnecessary",
+            correctOption = "B",
+            explanation = "B) indispensable -> 'indispensable part' (vazgeçilmez bir parçası). Ezop masalları zamanla çocuk edebiyatının vazgeçilmez (indispensable) bir parçası olmuştur. (indifferent: kayıtsız, imprecise: belirsiz, impartial: tarafsız, unnecessary: gereksiz).",
+            illustrationEmoji = "📖"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q3",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "3. Scientists have ---- counted the number of sunspots on the Sun for several centuries; however, it was possible to easily predict the number through the pattern obtained by plotting the average annual number. (2026-YDT)",
+            optionA = "swiftly",
+            optionB = "persuasively",
+            optionC = "adequately",
+            optionD = "painstakingly",
+            optionE = "deliberately",
+            correctOption = "D",
+            explanation = "D) painstakingly -> 'painstakingly counted' (büyük bir titizlikle ve özenle/zahmetle saymışlardır). (swiftly: hızla, persuasively: ikna edici şekilde, adequately: yeterince, deliberately: kasten).",
+            illustrationEmoji = "☀️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q4",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "4. In 1876, Alexander Graham Bell patented a method of transforming sound into electrical impulses and vice versa, thereby making it possible to ---- the human voice over a wire. (2026-YDT)",
+            optionA = "imitate",
+            optionB = "transmit",
+            optionC = "conceal",
+            optionD = "modify",
+            optionE = "reinforce",
+            correctOption = "B",
+            explanation = "B) transmit -> 'transmit the human voice' (insan sesini iletmek/aktarmak). Graham Bell ses dalgalarını elektrik sinyaline dönüştürerek insan sesini kablo üzerinden iletmeyi (transmit) mümkün kıldı. (imitate: taklit etmek, conceal: gizlemek, modify: değiştirmek, reinforce: pekiştirmek).",
+            illustrationEmoji = "☎️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q5",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = VOCAB_PROMPT,
+            questionText = "5. The overall cost of single-use plastics is enormous when considered the environmental damage; yet, people ---- using them because of their convenience and affordability. (2026-YDT)",
+            optionA = "switch on",
+            optionB = "react against",
+            optionC = "interfere with",
+            optionD = "opt for",
+            optionE = "look through",
+            correctOption = "D",
+            explanation = "D) opt for -> 'opt for' (tercih etmek, seçmek). İnsanlar pratikliği ve uygun fiyatı nedeniyle tek kullanımlık plastikleri tercih etmektedir (opt for). (switch on: açmak, react against: tepki göstermek, interfere with: müdahale etmek, look through: göz gezdirmek).",
+            illustrationEmoji = "🛍️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q6",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "6. Although simple games ---- available on mainframe computers in the years after the Second World War, their widespread adoption ---- until the emergence personal computers. (2018-YDT)",
+            optionA = "were going to be / could wait",
+            optionB = "had been / should have waited",
+            optionC = "were / had to wait",
+            optionD = "used to be / would have waited",
+            optionE = "would have been / must have waited",
+            correctOption = "C",
+            explanation = "C) were / had to wait -> İkinci Dünya Savaşı sonrası dönemde oyunlar mevcuttu ('were available' - Past Simple). Yaygınlaşmaları ise kişisel bilgisayarlar çıkana kadar beklemek zorunda kaldı ('had to wait').",
+            illustrationEmoji = "🕹️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q7",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "7. The rapid disappearance of Arctic ice ---- the use of an undersea Internet cable, ---- a shorter path between Europe and Asia. (2018-YDT)",
+            optionA = "can enable / to be created",
+            optionB = "must enable / being created",
+            optionC = "would enable / to have created",
+            optionD = "may enable / creating",
+            optionE = "should enable / to be creating",
+            correctOption = "D",
+            explanation = "D) may enable / creating -> Kutup buzlarının erimesi denizaltı kablo kullanımını mümkün kılabilir ('may enable' - olasılık); bu da Avrupa ve Asya arasında daha kısa bir hat oluşturur ('creating' - participle kısaltması).",
+            illustrationEmoji = "🧊"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q8",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "8. The first woman to cycle around the world was the Latvian-American Annie Kopchovsky who ---- financial sponsorship in return for ---- an advertised placard on her bike. (2018-YDT)",
+            optionA = "had received / to be hung",
+            optionB = "was receiving / to hang",
+            optionC = "has been receiving / being hung",
+            optionD = "received / hanging",
+            optionE = "would receive / having hung",
+            correctOption = "D",
+            explanation = "D) received / hanging -> Dünyayı bisikletle dolaşan ilk kadın sponsorluk aldı ('received' - Past Simple) ve bisikletine afiş asma karşılığında ('in return for hanging' - preposition + Ving).",
+            illustrationEmoji = "🚴‍♀️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q9",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "9. Research has shown that children ---- secure attachments to parents develop more positive relationships with teachers and friends ---- their family. (2018-YDT)",
+            optionA = "with / beyond",
+            optionB = "in / about",
+            optionC = "of / towards",
+            optionD = "under / over",
+            optionE = "on / across",
+            correctOption = "A",
+            explanation = "A) with / beyond -> Ebeveynleriyle güvenli bağa sahip çocuklar ('children with secure attachments') ailelerinin ötesindeki ('beyond their family') arkadaş ve öğretmenlerle daha olumlu ilişkiler kurar.",
+            illustrationEmoji = "👨‍👩‍👧"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t5_q10",
+            unitTitle = "YKS Çıkmış Sorular • Test 5 (2026 & 2018 YDT)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "10. Research involving animals is controversial, but when conducted ---- ethical guidelines, it yields significant benefits ---- humans. (2018-YDT)",
+            optionA = "in / from",
+            optionB = "over / to",
+            optionC = "through / by",
+            optionD = "within / for",
+            optionE = "at / about",
+            correctOption = "D",
+            explanation = "D) within / for -> 'conducted within ethical guidelines' (etik ilkeler/kurallar dahilinde yürütüldüğünde) ve 'benefits for humans' (insanlar için faydalar sağlar).",
+            illustrationEmoji = "🐾"
+        )
+    )
+
+    val test6Questions: List<Grade8TestQuestion> = listOf(
+        Grade8TestQuestion(
+            id = "yks_p_t6_q1",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "1. At the start of the 20th century, nine out of ten people lived in rural areas where they worked on the land, ---- approximately half of the world’s population today lives in the city. (2018-YDT)",
+            optionA = "as",
+            optionB = "whereas",
+            optionC = "hence",
+            optionD = "so",
+            optionE = "whether",
+            correctOption = "B",
+            explanation = "B) whereas -> 20. yüzyıl başında 10 kişiden 9'u kırsalda yaşarken, oysa ki ('whereas' - zıtlık bağlacı) bugün dünya nüfusunun yaklaşık yarısı şehirde yaşamaktadır.",
+            illustrationEmoji = "🏙️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q2",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "2. An important task of childhood is learning how to bring emotions under reasonable control ---- children who cannot manage their emotions are likely to experience problems with other people. (2018-YDT)",
+            optionA = "once",
+            optionB = "since",
+            optionC = "even if",
+            optionD = "in case",
+            optionE = "unless",
+            correctOption = "B",
+            explanation = "B) since -> Duygularını yönetemeyen çocukların başkalarıyla sorun yaşaması muhtemel olduğundan / çünkü ('since' - sebep bağlacı) çocukluğun önemli bir görevi duyguları kontrol etmeyi öğrenmektir.",
+            illustrationEmoji = "🧒"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q3",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "3. Not ---- speaker can create great literature, but ---- who knows a language can create and understand new sentences. (2018-YDT)",
+            optionA = "one / everybody",
+            optionB = "every / anybody",
+            optionC = "each / nobody",
+            optionD = "another / someone",
+            optionE = "any / no one",
+            correctOption = "B",
+            explanation = "B) every / anybody -> Her konuşmacı büyük edebiyat yapamaz ('Not every speaker...'), ama bir dili bilen herhangi biri ('anybody who knows a language...') yeni cümleler kurabilir ve anlayabilir.",
+            illustrationEmoji = "✍️"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q4",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "4. Given that it is highly likely that further reservoirs exist, the interior of our planet could contain at least six times ---- much water ---- all the world’s oceans do. (2018-YDT)",
+            optionA = "as / as",
+            optionB = "so / that",
+            optionC = "whether / or",
+            optionD = "both / and",
+            optionE = "either / or",
+            correctOption = "A",
+            explanation = "A) as / as -> 'as much ... as' (kadar). Gezegenimizin içi, dünyadaki tüm okyanusların sahip olduğu suyun en az altı katı kadar ('six times as much water as...') su barındırabilir.",
+            illustrationEmoji = "🌊"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q5",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "5. The panda has become an international symbol for conservation since 1990, winning the public’s affection ---- their distinctive black and white markings and clumsy behaviour. (2018-YDT)",
+            optionA = "in spite of",
+            optionB = "on behalf of",
+            optionC = "thanks to",
+            optionD = "in contrast to",
+            optionE = "except for",
+            correctOption = "C",
+            explanation = "C) thanks to -> Pandalar kendilerine özgü siyah-beyaz desenleri ve sevimli sakar hareketleri sayesinde ('thanks to') halkın sevgisini kazanmıştır. (in spite of: -e rağmen, on behalf of: adına, except for: hariç).",
+            illustrationEmoji = "🐼"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q6",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "6. Implantation of the embryo is a milestone in human development as it is from this stage onwards that the embryo ---- to take shape and the overall body plan ----. (2019-YDT)",
+            optionA = "began / had been decided",
+            optionB = "begins / is decided",
+            optionC = "had begun / will be decided",
+            optionD = "will begin / was decided",
+            optionE = "is beginning / has been decided",
+            correctOption = "B",
+            explanation = "B) begins / is decided -> Bilimsel gerçeklik ve genel kural anlatıldığı için Simple Present Tense: embriyo şekil almaya başlar ('begins') ve genel vücut planı belirlenir ('is decided').",
+            illustrationEmoji = "🔬"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q7",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "7. Even though the theory of dualism ----, many people still cling to the idea that consciousness ---- outside of the body. (2019-YDT)",
+            optionA = "has been disproven / can exist",
+            optionB = "was disproven / could exist",
+            optionC = "is disproven / had to exist",
+            optionD = "had been disproven / should have existed",
+            optionE = "will be disproven / must have existed",
+            correctOption = "A",
+            explanation = "A) has been disproven / can exist -> Düalizm teorisi çürütülmüş olmasına karşın ('has been disproven' - etkisi süren eylem), birçok kişi bilincin beden dışında var olabileceği ('can exist') fikrine tutunmaktadır.",
+            illustrationEmoji = "🧠"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q8",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "8. The Great Barrier Reef is one of the longest reefs in the world, ---- more than 2000 kilometres along the northeastern coast of Australia. (2019-YDT)",
+            optionA = "to have extended",
+            optionB = "to extend",
+            optionC = "having been extended",
+            optionD = "extending",
+            optionE = "having extended",
+            correctOption = "D",
+            explanation = "D) extending -> Avustralya'nın kuzeydoğu kıyısı boyunca 2000 km'den fazla uzanan ('extending' - etken sıfat-fiil / present participle kısaltması).",
+            illustrationEmoji = "🐠"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q9",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "9. ---- World War II, many of the factories that had been devoted to military production ---- the fighting were converted back to their original, civilian uses. (2019-YDT)",
+            optionA = "At / with",
+            optionB = "Following / during",
+            optionC = "Along / over",
+            optionD = "Through / within",
+            optionE = "Across / for",
+            correctOption = "B",
+            explanation = "B) Following / during -> İkinci Dünya Savaşı'nın ardından ('Following World War II'), savaş/çatışmalar sırasında ('during the fighting') askeri üretime ayrılmış olan fabrikalar sivil kullanıma döndürüldü.",
+            illustrationEmoji = "🏭"
+        ),
+        Grade8TestQuestion(
+            id = "yks_p_t6_q10",
+            unitTitle = "YKS Çıkmış Sorular • Test 6 (2018-2019 YDT Dilbilgisi)",
+            promptText = GRAMMAR_PROMPT,
+            questionText = "10. Any mental exercise helps cognition ---- building, lengthening, or strengthening the pathways that carry information ---- neurons. (2019-YDT)",
+            optionA = "in / upon",
+            optionB = "at / with",
+            optionC = "off / from",
+            optionD = "towards / beneath",
+            optionE = "by / between",
+            correctOption = "E",
+            explanation = "E) by / between -> 'by building...' (-erek/-arak anlamında by + gerund) ve nöronlar arasında ('between neurons' - iki veya daha fazla şey arasında).",
+            illustrationEmoji = "⚡"
+        )
+    )
+}

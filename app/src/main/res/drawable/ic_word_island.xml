@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Sky -->
+    <path android:fillColor="#E0F7FA" android:pathData="M 0,0 L 48,0 L 48,48 L 0,48 Z" />
+    <path android:fillColor="#FFD54F" android:pathData="M 40,8 A 4,4 0 1,1 40,8.01" />
+
+    <!-- Ocean water -->
+    <path android:fillColor="#0288D1" android:pathData="M 0,26 Q 24,24 48,26 L 48,48 L 0,48 Z" />
+    <path android:fillColor="#039BE5" android:pathData="M 0,30 Q 24,28 48,30 L 48,48 L 0,48 Z" />
+    <path android:strokeColor="#B3E5FC" android:strokeWidth="0.8" android:pathData="M 4,33 L 14,33 M 34,32 L 44,32 M 18,36 L 30,36" />
+
+    <!-- Sandy Island mound in center of ocean -->
+    <path android:fillColor="#FFE082" android:pathData="M 10,34 Q 24,22 38,34 Q 30,38 24,37 Q 16,38 10,34 Z" />
+    <path android:fillColor="#FFD54F" android:pathData="M 12,33 Q 24,24 36,33 Q 28,36 24,35 Q 18,36 12,33 Z" />
+
+    <!-- Palm tree trunk on island -->
+    <path android:fillColor="#6D4C41" android:pathData="M 23,31 Q 25,23 21,14 L 23,14 Q 27,23 25,31 Z" />
+
+    <!-- Palm leaves -->
+    <path android:fillColor="#2E7D32" android:pathData="M 22,14 Q 14,13 11,18 Q 16,17 22,14 Z" />
+    <path android:fillColor="#388E3C" android:pathData="M 22,14 Q 15,9 13,4 Q 18,9 22,14 Z" />
+    <path android:fillColor="#43A047" android:pathData="M 22,14 Q 26,7 32,5 Q 29,11 22,14 Z" />
+    <path android:fillColor="#2E7D32" android:pathData="M 22,14 Q 30,12 34,17 Q 27,16 22,14 Z" />
+    <path android:fillColor="#1B5E20" android:pathData="M 22,14 Q 22,19 25,22 Q 24,17 22,14 Z" />
+</vector>

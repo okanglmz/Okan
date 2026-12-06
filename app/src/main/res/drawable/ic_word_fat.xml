@@ -1,0 +1,68 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Shadow under feet -->
+    <path
+        android:fillColor="#20000000"
+        android:pathData="M 14,44 Q 24,47 34,44 Q 24,42 14,44 Z" />
+
+    <!-- Legs / feet -->
+    <path android:fillColor="#3E2723" android:pathData="M 18,39 L 22,39 L 21,44 L 16,44 Z" />
+    <path android:fillColor="#3E2723" android:pathData="M 26,39 L 30,39 L 32,44 L 27,44 Z" />
+
+    <!-- Chubby pants / shorts -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M 15,31 L 33,31 L 32,40 L 26,40 L 24,35 L 22,40 L 16,40 Z" />
+    <!-- Belt -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M 14.5,30 L 33.5,30 L 33.5,32 L 14.5,32 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 22.5,29.5 L 25.5,29.5 L 25.5,32.5 L 22.5,32.5 Z" />
+
+    <!-- Plump round belly & body (Orange t-shirt) -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M 11,21 Q 8,30 16,33 L 32,33 Q 40,30 37,21 Q 34,18 24,18 Q 14,18 11,21 Z" />
+
+    <!-- Chubby arms resting on belly -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M 10,21 Q 7,27 12,30 Q 14,28 13,24 Z" />
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M 38,21 Q 41,27 36,30 Q 34,28 35,24 Z" />
+
+    <!-- Neck -->
+    <path
+        android:fillColor="#FFAB91"
+        android:pathData="M 22,17 L 26,17 L 26,19 L 22,19 Z" />
+
+    <!-- Round chubby face & double chin -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M 15,10 Q 14,18 24,18.5 Q 34,18 33,10 Q 32,5 24,5 Q 16,5 15,10 Z" />
+
+    <!-- Rosy cheeks -->
+    <path android:fillColor="#FF8A80" android:pathData="M 17,13 A 1.5,1.5 0 1,1 17,13.01" />
+    <path android:fillColor="#FF8A80" android:pathData="M 31,13 A 1.5,1.5 0 1,1 31,13.01" />
+
+    <!-- Eyes (happy) -->
+    <path android:fillColor="#212121" android:pathData="M 19,10 A 1,1 0 1,1 19,10.01" />
+    <path android:fillColor="#212121" android:pathData="M 29,10 A 1,1 0 1,1 29,10.01" />
+
+    <!-- Cheerful smile -->
+    <path
+        android:strokeColor="#BF360C"
+        android:strokeWidth="1.2"
+        android:pathData="M 21,13.5 Q 24,16 27,13.5" />
+
+    <!-- Hair -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M 16,7 Q 24,3 32,7 Q 34,9 33,11 Q 31,7 24,6 Q 17,7 15,11 Q 14,9 16,7 Z" />
+</vector>

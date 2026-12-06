@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Forest / rock background -->
+    <path android:fillColor="#37474F" android:pathData="M 0,0 L 48,0 L 48,48 L 0,48 Z" />
+    <!-- Rocks on left -->
+    <path android:fillColor="#455A64" android:pathData="M 0,0 L 18,0 L 16,36 L 0,36 Z" />
+    <path android:fillColor="#263238" android:pathData="M 0,16 L 14,16 L 15,36 L 0,36 Z" />
+    <!-- Rocks on right -->
+    <path android:fillColor="#455A64" android:pathData="M 30,0 L 48,0 L 48,36 L 32,36 Z" />
+    <path android:fillColor="#263238" android:pathData="M 34,16 L 48,16 L 48,36 L 33,36 Z" />
+    <!-- Green foliage on top rocks -->
+    <path android:fillColor="#43A047" android:pathData="M 2,0 Q 10,-3 16,3 L 14,7 L 0,7 Z" />
+    <path android:fillColor="#43A047" android:pathData="M 32,3 Q 38,-3 46,0 L 48,7 L 34,7 Z" />
+
+    <!-- Waterfall rushing down center -->
+    <path android:fillColor="#0288D1" android:pathData="M 17,0 L 31,0 L 33,36 L 15,36 Z" />
+    <path android:fillColor="#4FC3F7" android:pathData="M 19,0 L 29,0 L 31,36 L 17,36 Z" />
+    <!-- Foaming white water streams -->
+    <path android:fillColor="#E0F7FA" android:pathData="M 21,0 L 23,0 L 24,35 L 22,35 Z M 25,2 L 27,2 L 28,36 L 26,36 Z" />
+
+    <!-- Splash / foam pool at bottom -->
+    <path android:fillColor="#E0F7FA" android:pathData="M 10,34 Q 24,32 38,34 Q 42,38 36,40 Q 24,42 12,40 Q 6,38 10,34 Z" />
+    <!-- Plunge pool -->
+    <path android:fillColor="#0277BD" android:pathData="M 0,36 Q 24,34 48,36 L 48,48 L 0,48 Z" />
+    <path android:fillColor="#29B6F6" android:pathData="M 4,40 Q 24,37 44,40 L 48,48 L 0,48 Z" />
+</vector>

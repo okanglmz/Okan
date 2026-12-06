@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Green landscape -->
+    <path android:fillColor="#81C784" android:pathData="M 0,0 L 48,0 L 48,48 L 0,48 Z" />
+
+    <!-- Left green hill -->
+    <path android:fillColor="#4CAF50" android:pathData="M 0,0 L 22,0 Q 26,16 10,24 Q 0,30 0,48 Z" />
+
+    <!-- Right green hill -->
+    <path android:fillColor="#66BB6A" android:pathData="M 28,0 L 48,0 L 48,48 L 26,48 Q 42,32 30,22 Q 24,12 28,0 Z" />
+
+    <!-- Winding blue river in perspective (narrow in distance, wide in foreground) -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M 22,0 L 28,0 Q 24,12 30,22 Q 42,32 26,48 L 0,48 Q 0,30 10,24 Q 26,16 22,0 Z" />
+
+    <!-- River water flow lines / surface shimmer -->
+    <path
+        android:strokeColor="#81D4FA"
+        android:strokeWidth="1.2"
+        android:pathData="M 24,4 Q 23,10 26,16 M 22,18 Q 18,22 16,26 M 24,28 Q 28,34 18,44" />
+
+    <!-- Trees on riverbank -->
+    <path android:fillColor="#2E7D32" android:pathData="M 6,12 A 4,4 0 1,1 6,12.01" />
+    <path android:fillColor="#1B5E20" android:pathData="M 40,16 A 5,5 0 1,1 40,16.01" />
+    <path android:fillColor="#2E7D32" android:pathData="M 38,38 A 4,4 0 1,1 38,38.01" />
+</vector>

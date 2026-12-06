@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Shadow under feet -->
+    <path
+        android:fillColor="#20000000"
+        android:pathData="M 18,44 Q 24,46 30,44 Q 24,42 18,44 Z" />
+
+    <!-- Thin legs & shoes -->
+    <path android:fillColor="#1565C0" android:pathData="M 21.5,28 L 23.5,28 L 22.5,42 L 20.5,42 Z" />
+    <path android:fillColor="#1565C0" android:pathData="M 24.5,28 L 26.5,28 L 27.5,42 L 25.5,42 Z" />
+    <path android:fillColor="#212121" android:pathData="M 19.5,42 L 23,42 L 22.5,44 L 19,44 Z" />
+    <path android:fillColor="#212121" android:pathData="M 25,42 L 28.5,42 L 29,44 L 25.5,44 Z" />
+
+    <!-- Tall slim torso (Green striped polo) -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M 21,16 L 27,16 L 26.5,29 L 21.5,29 Z" />
+    <!-- Thin arms hanging straight down -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M 19.5,17 L 21,17 L 20.5,28 L 19,28 Z" />
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M 27,17 L 28.5,17 L 29,28 L 27.5,28 Z" />
+
+    <!-- Neck -->
+    <path android:fillColor="#FFAB91" android:pathData="M 23,13.5 L 25,13.5 L 25,16 L 23,16 Z" />
+
+    <!-- Slender face -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M 21,6.5 Q 21,14 24,14 Q 27,14 27,6.5 Q 27,4 24,4 Q 21,4 21,6.5 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#212121" android:pathData="M 22.5,8.5 A 0.7,0.7 0 1,1 22.5,8.51" />
+    <path android:fillColor="#212121" android:pathData="M 25.5,8.5 A 0.7,0.7 0 1,1 25.5,8.51" />
+    <!-- Smile -->
+    <path android:strokeColor="#C62828" android:strokeWidth="0.8" android:pathData="M 23,11 Q 24,12 25,11" />
+    <!-- Hair -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M 21,6 Q 24,3 27,6 Q 27.5,7.5 27,8 Q 26,5 24,4.5 Q 22,5 21,8 Q 20.5,7.5 21,6 Z" />
+</vector>

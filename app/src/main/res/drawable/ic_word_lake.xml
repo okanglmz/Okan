@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Sky -->
+    <path
+        android:fillColor="#E1F5FE"
+        android:pathData="M 0,0 L 48,0 L 48,48 L 0,48 Z" />
+
+    <!-- Distant mountain peaks -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M 2,21 L 11,12 L 18,19 L 26,10 L 36,20 L 46,14 L 48,16 L 48,25 L 0,25 Z" />
+    <!-- Snow on mountain peaks -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M 11,12 L 13,15 L 9,15 Z M 26,10 L 29,14 L 23,14 Z M 46,14 L 48,16 L 44,16 Z" />
+
+    <!-- Green hillside shores around the lake -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M 0,22 Q 14,19 28,23 Q 38,21 48,24 L 48,48 L 0,48 Z" />
+
+    <!-- Calm Blue Lake Basin -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M 0,27 Q 16,23 32,26 Q 42,28 48,26 L 48,42 Q 36,46 22,43 Q 10,45 0,41 Z" />
+    <!-- Water reflections / light blue shimmer -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M 4,29 Q 18,26 30,28 Q 40,30 46,28 L 46,38 Q 34,42 22,39 Q 12,41 4,37 Z" />
+    <path
+        android:strokeColor="#E1F5FE"
+        android:strokeWidth="0.8"
+        android:pathData="M 10,32 L 24,32 M 16,35 L 34,35 M 26,38 L 40,38" />
+
+    <!-- Pine trees on lake shore (left) -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M 5,19 L 8,24 L 2,24 Z M 5,22 L 9,27 L 1,27 Z M 4.5,27 L 5.5,27 L 5.5,29 L 4.5,29 Z" />
+    <!-- Pine tree (right) -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M 42,20 L 45,25 L 39,25 Z M 42,23 L 46,28 L 38,28 Z M 41.5,28 L 42.5,28 L 42.5,30 L 41.5,30 Z" />
+
+    <!-- Grassy foreground shore -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M 0,42 Q 12,46 24,43 Q 36,45 48,43 L 48,48 L 0,48 Z" />
+</vector>

@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Outer wooden cabinet -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M 6,10 L 42,10 L 42,38 L 6,38 Z" />
+    <!-- Top trim -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M 4,8 L 44,8 L 42,10 L 6,10 Z" />
+
+    <!-- Left door -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M 8,12 L 23,12 L 23,36 L 8,36 Z" />
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M 10,14 L 21,14 L 21,34 L 10,34 Z" />
+    <!-- Left handle -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 20,22 L 21.5,22 L 21.5,26 L 20,26 Z" />
+
+    <!-- Right door -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M 25,12 L 40,12 L 40,36 L 25,36 Z" />
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M 27,14 L 38,14 L 38,34 L 27,34 Z" />
+    <!-- Right handle -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 26.5,22 L 28,22 L 28,26 L 26.5,26 Z" />
+
+    <!-- Center divider -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M 23.5,10 L 24.5,10 L 24.5,38 L 23.5,38 Z" />
+</vector>

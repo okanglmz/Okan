@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Wardrobe outer frame (wooden cabinet) -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M 8,6 L 40,6 L 40,42 L 8,42 Z" />
+    <!-- Top crown moulding -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M 6,4 L 42,4 L 40,6 L 8,6 Z" />
+    <!-- Wardrobe interior / back wall -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M 10,8 L 38,8 L 38,32 L 10,32 Z" />
+    <!-- Clothes rail / hanging bar -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 10,12 L 38,12 L 38,13.5 L 10,13.5 Z" />
+    <!-- Hanging clothes inside -->
+    <!-- Coat / shirt 1 (blue) -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M 14,13.5 L 18,15 L 20,26 L 12,26 L 14,15 Z" />
+    <!-- Shirt 2 (yellow) -->
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M 21,13.5 L 25,15 L 26,25 L 20,25 L 21,15 Z" />
+    <!-- Jacket 3 (red) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M 28,13.5 L 33,15 L 34,27 L 27,27 L 28,15 Z" />
+    <!-- Left door (open outward at angle) -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M 8,6 L 12,8 L 12,34 L 8,32 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M 11,20 L 12,20 L 12,24 L 11,24 Z" />
+    <!-- Right door (open outward at angle) -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M 40,6 L 36,8 L 36,34 L 40,32 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M 36,20 L 37,20 L 37,24 L 36,24 Z" />
+    <!-- Bottom drawer section -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M 9,33 L 39,33 L 39,41 L 9,41 Z" />
+    <!-- Drawer divider -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M 23.5,33 L 24.5,33 L 24.5,41 L 23.5,41 Z" />
+    <!-- Drawer handles -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 14,36.5 L 19,36.5 L 19,37.5 L 14,37.5 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 29,36.5 L 34,36.5 L 34,37.5 L 29,37.5 Z" />
+    <!-- Feet / legs -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M 8,42 L 12,42 L 12,45 L 9,45 Z" />
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M 36,42 L 40,42 L 39,45 L 36,45 Z" />
+</vector>

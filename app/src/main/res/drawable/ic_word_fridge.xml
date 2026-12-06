@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Refrigerator body -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M 12,5 L 36,5 L 36,43 L 12,43 Z" />
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M 14,7 L 34,7 L 34,41 L 14,41 Z" />
+
+    <!-- Top freezer door -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 14,7 L 34,7 L 34,18 L 14,18 Z" />
+    <!-- Freezer handle -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 15.5,10 L 17,10 L 17,16 L 15.5,16 Z" />
+
+    <!-- Divider line between freezer and main fridge -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M 13,18 L 35,18 L 35,19.5 L 13,19.5 Z" />
+
+    <!-- Bottom fridge door -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 14,19.5 L 34,19.5 L 34,41 L 14,41 Z" />
+    <!-- Main door handle -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M 15.5,22 L 17,22 L 17,32 L 15.5,32 Z" />
+
+    <!-- Fridge water/ice dispenser on door -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M 23,23 L 31,23 L 31,29 L 23,29 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M 25,25 L 29,25 L 29,28 L 25,28 Z" />
+
+    <!-- Fridge feet -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M 14,43 L 17,43 L 17,45 L 14,45 Z M 31,43 L 34,43 L 34,45 L 31,45 Z" />
+</vector>

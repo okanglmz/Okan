@@ -1,0 +1,6 @@
+{
+  "name": "English Quest",
+  "description": "Gamified English learning app for Turkish primary and secondary students (Grades 2-8) with vocabulary quizzes, matching pairs, odd-one-out, inline word choosers, and drag-and-drop blanks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
